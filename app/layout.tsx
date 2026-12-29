@@ -9,11 +9,6 @@ const _geistMono = Geist_Mono({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: 'LTD - Laboratório de Transformação Digital',
   description: 'O Laboratório de Transformação Digital (LTD) da Estácio une academia e serviço público para desenvolver soluções tecnológicas inovadoras.',
-  icons: {
-    icon: '/logo-estacio.png',
-    apple: '/logo-estacio.png',
-    shortcut: '/logo-estacio.png',
-  },
 }
 
 export default function RootLayout({
